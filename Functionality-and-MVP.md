@@ -2,7 +2,7 @@
 
 ## **1. User Authorization**
 - Users can sign up, sign in, log out.<br>
-    &#8594; Demo login to allow prospective users to experiment with website
+&nbsp;&nbsp;&nbsp;&#8594; Demo login to allow prospective users to experiment with website
 - Users will have their own profile where they will be able to host their own videos.
 - Logged in users are able to grade/leave feedback to other users' videos.
 

@@ -1,6 +1,11 @@
 # Functionality and MVP
 
-## **1. Use Authorization**
+## **1. User Authorization**
 - Users can sign up, sign in, log out.<br>
     &#8594; Demo login to allow prospective users to experiment with website
+- Users will have their own profile where they will be able to host their own videos.
+- Logged in users are able to grade/leave feedback to other users' videos.
+
+## **2. Display videos**
 - User can upload video responses to interview questions after logging in.
+- Users will be shown an index of video interview responses to different behavioral questions.

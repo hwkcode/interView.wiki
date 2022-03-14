@@ -16,5 +16,5 @@
 
 ## **4. Feedback Section**
 - Feedback section will be split into two categories:<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a. What the user did well
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a. What the user did well<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b. What the user can improve on

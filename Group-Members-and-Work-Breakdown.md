@@ -21,7 +21,7 @@
 
 ### March 16
 **QG**: Finish splash page - login & signup interface<br>
-**AC**: Finish index page<br>
+**AC**: Finish video index page<br>
 **IF/JK**: Finish frontend - actions, reducers, etc.<br>
 **All**: Complete scoring rubric
 

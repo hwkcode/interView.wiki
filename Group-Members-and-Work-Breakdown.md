@@ -9,10 +9,10 @@
 ## Work Breakdown:
 
 ### March 14
-- **QG/AC**: Connect user authorization to front end
-- **IF/JK**: Connect React Application to MongoDB
-- Set up AWS and video seeding
-- Complete models & controllers
+**QG/AC**: Connect user authorization to front end
+**IF/JK**: Connect React Application to MongoDB
+Set up AWS and video seeding
+Complete models & controllers
 
 ### March 15
 - Start splash page - login & signup interface

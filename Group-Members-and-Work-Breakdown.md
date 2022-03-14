@@ -30,7 +30,7 @@
 
 ### March 18
 **IF/JK**: Complete Production README.md<br>
-**ALL**: Clean up any remaining bugs<br>
+**All**: Clean up any remaining bugs<br>
 **QG/AC**: Complete finishing touches on CSS
 
 

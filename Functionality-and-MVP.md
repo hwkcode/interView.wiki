@@ -15,6 +15,6 @@
 - The combined score results of submitted rubrics and number of scorers will be shown next to video. 
 
 ## **4. Feedback Section**
-- Feedback section will be split into two categories:
+- Feedback section will be split into two categories:<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a. What the user did well
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b. What the user can improve on

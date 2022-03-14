@@ -11,26 +11,26 @@
 ### March 14
 **QG/AC**: Connect user authorization to front end<br>
 **IF/JK**: Connect React Application to MongoDB<br>
-Set up AWS and video seeding<br>
+**AC**: Set up AWS and video seeding<br>
 Complete models & controllers
 
 ### March 15
-- Start splash page - login & signup interface
-- Start video index page
-- Start frontend - actions, reducers, etc.
+**QG**: Start splash page - login & signup interface<br>
+**AC**: Start video index page<br>
+**IF/JK**: Start frontend - actions, reducers, etc.
 
 ### March 16
-- Finish splash page - login & signup interface - Qien Gao
-- Finish index page - Alex Clark
-- Finish frontend - actions, reducers, etc. - Ian Farr, Jonathan Kim
-- Complete scoring rubric - everyone
+**QG**: Finish splash page - login & signup interface<br>
+**AC**: Finish index page<br>
+**IF/JK**: Finish frontend - actions, reducers, etc.<br>
+**All**: Complete scoring rubric
 
 ### March 17
-- Complete feedback/comments section - everyone
+**All**: Complete feedback/comments section
 
 ### March 18
-- Complete Production README.md
-- Clean up any remaining bugs
-- Complete finishing touches on CSS
+**IF/JK**: Complete Production README.md<br>
+**ALL**: Clean up any remaining bugs<br>
+**QG/AC**: Complete finishing touches on CSS
 
 

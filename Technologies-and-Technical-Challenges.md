@@ -1,10 +1,12 @@
-## Technologies and Technical Challenges
+# Technologies and Technical Challenges
 
-# Technologies
-Backend: Node, Express, MongoDB
-Frontend: React and React Native with Redux
+## Technologies
+Backend: MongoDB/Express
+Frontend: React/Node.js
+Storage: AWS S3
 
+## Potential Technical Challenges
+- Video API library to allow users to record directly onto platform. 
 
-
-Bonus:
+## Bonus:
 - Real-time communication between users

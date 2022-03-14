@@ -15,22 +15,22 @@
 **IF/JK**: Complete models & controllers
 
 ### March 15
-**QG**: Start splash page - login & signup interface<br>
+**QG**: Finish splash page - login & signup interface (by lunch)<br>
 **AC**: Start video index page<br>
 **IF/JK**: Start frontend - actions, reducers, etc.
 
 ### March 16
-**QG**: Finish splash page - login & signup interface<br>
 **AC**: Finish video index page<br>
 **IF/JK**: Finish frontend - actions, reducers, etc.<br>
 **All**: Complete scoring rubric
 
 ### March 17
 **All**: Complete feedback/comments section
-
-### March 18
 **IF/JK**: Complete Production README.md<br>
 **All**: Clean up any remaining bugs<br>
 **QG/AC**: Complete finishing touches on CSS
+
+### March 18
+- Presentation Day!
 
 

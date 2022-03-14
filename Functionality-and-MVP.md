@@ -12,9 +12,10 @@
 
 ## **3. Scoring Rubric**
 - Scoring rubric will consist of different competencies and criteria 
-- The combined score results of submitted rubrics and number of scorers will be shown next to video. 
+- The combined score results of submitted rubrics and number of scorers will be shown next to videos. 
 
 ## **4. Feedback Section**
 - Feedback section will be split into two categories:<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a. What the user did well<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b. What the user can improve on
+- Feedback commentns will be shown underneath videos.

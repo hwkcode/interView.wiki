@@ -17,9 +17,9 @@
 **IF/JK**: Complete models & controllers
 - Models
 1. User (QG)
-2. Feedback
-3. Rubric
-4. Videos 
+2. Feedback (IF)
+3. Rubric 
+4. Videos (JK)
 
 ### March 15
 **QG**: Finish splash page - login & signup interface (by lunch)<br>

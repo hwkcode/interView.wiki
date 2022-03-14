@@ -10,9 +10,16 @@
 
 ### March 14
 **QG/AC**: Connect user authorization to front end<br>
-**IF/JK**: Connect React Application to MongoDB<br>
+**IF**: Connect React Application to MongoDB<br>
+- Set up MongoDB account
+- Create connection to MongoDB
 **AC**: Set up AWS and video seeding<br>
 **IF/JK**: Complete models & controllers
+- Models
+1. User (QG)
+2. Feedback
+3. Rubric
+4. Videos 
 
 ### March 15
 **QG**: Finish splash page - login & signup interface (by lunch)<br>

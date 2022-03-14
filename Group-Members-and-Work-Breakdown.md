@@ -12,7 +12,7 @@
 **QG/AC**: Connect user authorization to front end<br>
 **IF/JK**: Connect React Application to MongoDB<br>
 **AC**: Set up AWS and video seeding<br>
-**AC/JK**: Complete models & controllers
+**IF/JK**: Complete models & controllers
 
 ### March 15
 **QG**: Start splash page - login & signup interface<br>

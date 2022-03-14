@@ -10,7 +10,7 @@
 
 ### March 14
 - **QG/AC**: Connect user authorization to front end
-- **IF, JK**: Connect React Application to MongoDB
+- **IF/JK**: Connect React Application to MongoDB
 - Set up AWS and video seeding
 - Complete models & controllers
 

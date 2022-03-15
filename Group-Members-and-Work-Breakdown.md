@@ -13,6 +13,7 @@
 **IF**: Connect React Application to MongoDB<br>
 - Set up MongoDB account<br>
 - Create connection to MongoDB<br>
+
 **AC**: Set up AWS and video seeding<br>
 **IF/JK**: Complete models & controllers
 - Models

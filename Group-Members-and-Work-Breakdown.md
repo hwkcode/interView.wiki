@@ -17,9 +17,9 @@
 **AC**: Set up AWS and video seeding<br>
 **IF/JK**: Complete models & controllers
 - Models
-1. User (QG)
+1. User (JK)
 2. Feedback (IF)
-3. Rubric 
+3. Rubric (IF)
 4. Videos (JK)
 
 ### March 15
